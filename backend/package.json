@@ -1,0 +1,21 @@
+{
+  "name": "cloud-optimization-tracker",
+  "version": "1.0.0",
+  "description": "A cloud optimization tracker application using the Agentic API with a Vue.js dashboard.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "dotenv": "^10.0.0",
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "jest": "^26.6.0",
+    "supertest": "^6.1.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
